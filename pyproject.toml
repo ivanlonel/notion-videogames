@@ -70,7 +70,7 @@ dev = [
   "pytest~=9.2",
   "ruff~=0.17",
   "tryceratops~=2.4",
-  "ty~=0.0.107",
+  "ty~=1.2.0",
   "types-requests~=2.33",
 ]
 # This group lists packages that are not installed in the local environment but are used
