@@ -21,6 +21,7 @@ import ultimate_notion as uno
 from notion_client.errors import APIResponseError, HTTPResponseError, RequestTimeoutError
 from ultimate_notion import PropType
 from ultimate_notion.errors import SchemaError
+from ultimate_notion.obj_api import props as obj_props
 from ultimate_notion.obj_api.core import Unset
 from ultimate_notion.schema import Formula, Relation, Rollup
 
@@ -87,7 +88,9 @@ def _text(value: props.PropertyValue) -> str:
 
 
 def _relation_ids(value: props.PropertyValue) -> list[str]:
-    return [ref["id"] for ref in value.obj_ref.serialize_for_api()["relation"]]
+    relation = value.obj_ref
+    assert isinstance(relation, obj_props.Relation)
+    return [str(ref.id) for ref in relation.relation]
 
 
 @pytest.mark.parametrize(
