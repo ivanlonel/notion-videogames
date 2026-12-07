@@ -1,6 +1,6 @@
 [build-system]
 build-backend = "uv_build"
-requires = [ "uv-build>=0.13.9,<0.14" ]
+requires = [ "uv-build>=0.13.13,<0.14" ]
 
 [project]
 name = "notion-videogames"
@@ -30,7 +30,7 @@ dependencies = [
   "python-dotenv~=1.2",
   "requests~=2.34",
   "tenacity~=9.2",
-  "ultimate-notion~=0.11.0",
+  "ultimate-notion~=0.12.0",
   "urllib3",                 # Let requests dictate urllib3's version
 ]
 urls.Repository = "https://github.com/ivanlonel/notion-videogames"
@@ -65,7 +65,7 @@ dev = [
   "flake8-useless-assert~=0.4",
   "mypy[faster-cache]~=2.4",
   "pep8-naming~=0.15",
-  "prek~=0.5",
+  "prek~=0.6",
   "pylint~=4.1",
   "pytest~=9.2",
   "ruff~=0.17",
@@ -80,7 +80,7 @@ dev = [
 hooks = [
   "pre-commit-hooks~=6.0",
   "pyproject-fmt~=2.31",
-  "sync-with-uv~=0.6",
+  "sync-with-uv~=0.7",
   "uv~=0.13",
 ]
 
