@@ -11,7 +11,7 @@ repos:
       - id: check-useless-excludes
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.15
+    rev: 0.14.0
     hooks:
       - id: uv-lock
         name: uv-lock (frozen)
@@ -72,12 +72,12 @@ repos:
       - id: text-unicode-replacement-char
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.4
+    rev: v2.31.6
     hooks:
       - id: pyproject-fmt
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args:
@@ -97,7 +97,7 @@ repos:
           - flake8-absolute-import==1.0.0.3  # sync-with-uv
           - flake8-annotations==3.3.2  # sync-with-uv
           - flake8-boolean-trap==1.0.1  # sync-with-uv
-          - flake8-bugbear==26.12.12  # sync-with-uv
+          - flake8-bugbear==26.12.18  # sync-with-uv
           - flake8-builtins==3.2.0  # sync-with-uv
           - flake8-classmethod-staticmethod==2.1  # sync-with-uv
           - flake8-cognitive-complexity==0.1.0  # sync-with-uv
@@ -131,12 +131,12 @@ repos:
           - snowballstemmer==3.2.1  # sync-with-uv
 
   - repo: https://github.com/PyCQA/pylint
-    rev: v4.2.0
+    rev: v4.2.1
     hooks:
       - id: pylint
         # pylint's inference and import-order engines, pinned so they change only with uv.lock.
         additional_dependencies:
-          - astroid==4.4.1  # sync-with-uv
+          - astroid==4.4.2  # sync-with-uv
           - isort==9.0.2  # sync-with-uv
           - mccabe==0.7.0  # sync-with-uv
 
